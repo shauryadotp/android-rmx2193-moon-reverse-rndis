@@ -1,0 +1,1 @@
+<resources><string-array name="config_tether_usb_regexs"><item>usb[0-9]+</item></string-array></resources>

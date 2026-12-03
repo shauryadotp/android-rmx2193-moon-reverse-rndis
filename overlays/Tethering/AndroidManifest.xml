@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="local.moon.reverseusb.tethering" android:versionCode="1" android:versionName="1">
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="31"/>
+    <application android:hasCode="false"/>
+    <overlay android:targetPackage="com.android.networkstack.tethering" android:targetName="TetheringConfig" android:isStatic="true" android:priority="9999"/>
+</manifest>

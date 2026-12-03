@@ -1,0 +1,6 @@
+id=moon_reverse_usb
+name=Moon USB reverse tethering
+version=1.0
+versionCode=1
+author=Moon local build
+description=Use the RNDIS USB gadget as an Android Ethernet client on Realme Moon.
